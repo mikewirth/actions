@@ -1,5 +1,11 @@
 # @relayrunner/actions
 
+## 1.5.0
+
+### Minor Changes
+
+- 8cfe666: `relay.yml` takes a `heaven` input, so RelayRunner can route a job to Heaven runners.
+
 ## 1.4.0
 
 ### Minor Changes
